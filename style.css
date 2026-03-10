@@ -1,0 +1,55 @@
+/* Paleta de colores diferente: Verdes y Grises */
+body {
+    background-color: #e9ecef;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.contenedor-principal {
+    display: flex;
+    background: white;
+    width: 90%;
+    max-width: 900px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.sidebar {
+    background-color: #1b4332; /* Verde Bosque */
+    color: white;
+    padding: 40px;
+    width: 30%;
+    text-align: center;
+}
+
+.contenido {
+    padding: 40px;
+    width: 70%;
+}
+
+.tarjeta {
+    background: #f8f9fa;
+    margin-bottom: 20px;
+    padding: 15px;
+    border-left: 5px solid #2d6a4f;
+}
+
+button {
+    background-color: #40916c;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #1b4332;
+    transform: scale(1.05);
+}
